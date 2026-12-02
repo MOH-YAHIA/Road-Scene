@@ -1,0 +1,40 @@
+# Dataset
+dataset:
+  root_dir: dataset/CamVid
+  image_size: [224, 224]
+  ignore_index: -1
+
+# Model
+model:
+  num_classes: 32 
+  n_freeze_layers: 2 # [stem, layer1, layer2, layer3, layer4]
+
+# Training
+training:
+  epochs: 2
+  batch_size: 4
+  num_workers: 0
+  pin_memory: true
+  seed: 42
+  early_stopping_patience: 4
+
+  encoder_lr: 0.0001
+  decoder_lr: 0.001
+  weight_decay: 0.0001
+
+  scheduler_factor: 0.5
+  scheduler_patience: 3
+  min_lr: 0.00001
+
+# Output
+output:
+  checkpoint_dir: checkpoints/deeplab_v3_plus
+  log_dir: logs/deeplab_v3_plus
+  best_model_name: best_model_1.pth
+  last_model_name: last_model_1.pth
+  log_name: train_1.log
+
+# WandB
+wandb:
+  project: CamVid-Semantic-Segmentation
+  run_name: deeplab_v3_plus_1
