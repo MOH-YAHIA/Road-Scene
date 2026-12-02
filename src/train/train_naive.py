@@ -24,7 +24,7 @@ def set_seed(seed):
 
 
 def main():
-    config_path = Path("configs/niave_config.yml")
+    config_path = Path("configs/naive_config.yml")
 
     with config_path.open("r", encoding="utf-8") as file:
         config = yaml.safe_load(file)
@@ -37,6 +37,8 @@ def main():
     setup_logger(f"{log_dir}/{output_config['log_name']}")
     logger = logging.getLogger(__name__)
     set_seed(config["training"]["seed"])
+
+    logger.info("Config: %s", config)
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     logger.critical("Device: %s", device)

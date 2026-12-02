@@ -37,6 +37,7 @@ def main():
     setup_logger(f"{log_dir}/{output_config['log_name']}")
     logger = logging.getLogger(__name__)
     set_seed(config["training"]["seed"])
+    logger.info("Config: %s", config)
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     logger.critical("Device: %s", device)

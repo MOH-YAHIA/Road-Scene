@@ -1,24 +1,24 @@
 # Dataset
 dataset:
-  root_dir: /kaggle/input/datasets/carlolepelaars/camvid/CamVid
+  root_dir: dataset/CamVid
   image_size: [224, 224]
   ignore_index: -1
 
 # Model
 model:
   num_classes: 32 
-  n_freeze_layers: 3 # range of [0,5]
+  n_freeze_layers: 5 # [stem, layer1, layer2, layer3, layer4]
 
 # Training
 training:
-  epochs: 30
-  batch_size: 32
-  num_workers: 4
+  epochs: 2
+  batch_size: 4
+  num_workers: 0
   pin_memory: true
   seed: 42
   early_stopping_patience: 4
 
-  encoder_lr: 0.001
+  encoder_lr: 0.0001
   decoder_lr: 0.001
   weight_decay: 0.0001
 
@@ -30,11 +30,11 @@ training:
 output:
   checkpoint_dir: checkpoints/u_net
   log_dir: logs/u_net
-  best_model_name: best_model_5.pth
-  last_model_name: last_model_5.pth
-  log_name: train_5.log
+  best_model_name: best_model_6.pth
+  last_model_name: last_model_6.pth
+  log_name: train_6.log
 
 # WandB
 wandb:
   project: CamVid-Semantic-Segmentation
-  run_name: u_net_5
+  run_name: u_net_6
