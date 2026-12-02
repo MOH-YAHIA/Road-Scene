@@ -1,0 +1,542 @@
+17:16:17 | [train_deeplab_v3_plus.py] | INFO: Config: {'dataset': {'root_dir': '/kaggle/input/datasets/carlolepelaars/camvid/CamVid', 'image_size': [224, 224], 'ignore_index': -1}, 'model': {'num_classes': 32, 'n_freeze_layers': 2}, 'training': {'epochs': 50, 'batch_size': 16, 'num_workers': 4, 'pin_memory': True, 'seed': 42, 'early_stopping_patience': 20, 'encoder_lr': 0.0001, 'decoder_lr': 0.001, 'weight_decay': 0.0001, 'scheduler_factor': 0.5, 'scheduler_patience': 3, 'min_lr': 1e-05}, 'output': {'checkpoint_dir': 'checkpoints/deeplab_v3_plus', 'log_dir': 'logs/deeplab_v3_plus', 'best_model_name': 'best_model.pth', 'last_model_name': 'last_model.pth', 'log_name': 'train.log'}, 'wandb': {'project': 'CamVid-Semantic-Segmentation-models-compare', 'run_name': 'Deeplab-V3+'}}
+17:16:17 | [train_deeplab_v3_plus.py] | CRITICAL: Device: cuda
+17:16:29 | [train_deeplab_v3_plus.py] | INFO: Classes (32): ['Animal', 'Archway', 'Bicyclist', 'Bridge', 'Building', 'Car', 'CartLuggagePram', 'Child', 'Column_Pole', 'Fence', 'LaneMkgsDriv', 'LaneMkgsNonDriv', 'Misc_Text', 'MotorcycleScooter', 'OtherMoving', 'ParkingBlock', 'Pedestrian', 'Road', 'RoadShoulder', 'Sidewalk', 'SignSymbol', 'Sky', 'SUVPickupTruck', 'TrafficCone', 'TrafficLight', 'Train', 'Tree', 'Truck_Bus', 'Tunnel', 'VegetationMisc', 'Void', 'Wall']
+17:16:29 | [train_deeplab_v3_plus.py] | INFO: Train images: 369
+17:16:29 | [train_deeplab_v3_plus.py] | INFO: Validation images: 100
+17:16:31 | [train_deeplab_v3_plus.py] | INFO: Using 2 GPUs
+17:16:31 | [train_deeplab_v3_plus.py] | INFO: Starting training for 50 epochs
+17:16:37 | [train_utils.py] | INFO: Batch 1/24 | Loss: 3.5877 
+17:16:40 | [train_utils.py] | INFO: Batch 5/24 | Loss: 1.7330 
+17:16:45 | [train_utils.py] | INFO: Batch 9/24 | Loss: 1.2623 
+17:16:50 | [train_utils.py] | INFO: Batch 13/24 | Loss: 1.8124 
+17:16:54 | [train_utils.py] | INFO: Batch 17/24 | Loss: 1.1158 
+17:16:58 | [train_utils.py] | INFO: Batch 21/24 | Loss: 1.3701 
+17:17:09 | [train_deeplab_v3_plus.py] | INFO: Epoch 001/050 
+Train loss: 1.6402, pixel acc: 0.6154, mIoU: 0.0788 
+Val loss: 1.3706, pixel acc: 0.6486, mIoU: 0.1119 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:17:10 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.1119)
+17:17:13 | [train_utils.py] | INFO: Batch 1/24 | Loss: 1.1887 
+17:17:16 | [train_utils.py] | INFO: Batch 5/24 | Loss: 1.0685 
+17:17:18 | [train_utils.py] | INFO: Batch 9/24 | Loss: 1.0914 
+17:17:21 | [train_utils.py] | INFO: Batch 13/24 | Loss: 1.1628 
+17:17:24 | [train_utils.py] | INFO: Batch 17/24 | Loss: 1.1149 
+17:17:26 | [train_utils.py] | INFO: Batch 21/24 | Loss: 1.0853 
+17:17:32 | [train_deeplab_v3_plus.py] | INFO: Epoch 002/050 
+Train loss: 1.1195, pixel acc: 0.6954, mIoU: 0.1278 
+Val loss: 1.1501, pixel acc: 0.6854, mIoU: 0.1447 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:17:34 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.1447)
+17:17:37 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.8732 
+17:17:39 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.8957 
+17:17:42 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.8153 
+17:17:45 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.9897 
+17:17:47 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.9170 
+17:17:50 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.9489 
+17:17:55 | [train_deeplab_v3_plus.py] | INFO: Epoch 003/050 
+Train loss: 0.9198, pixel acc: 0.7505, mIoU: 0.1542 
+Val loss: 1.0516, pixel acc: 0.7111, mIoU: 0.1740 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:17:56 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.1740)
+17:17:59 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.8422 
+17:18:02 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.7418 
+17:18:05 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.9090 
+17:18:07 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5220 
+17:18:10 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.8409 
+17:18:12 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6870 
+17:18:17 | [train_deeplab_v3_plus.py] | INFO: Epoch 004/050 
+Train loss: 0.8626, pixel acc: 0.7572, mIoU: 0.1854 
+Val loss: 0.9934, pixel acc: 0.7090, mIoU: 0.2143 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:18:18 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2143)
+17:18:21 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6837 
+17:18:24 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.7102 
+17:18:26 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5680 
+17:18:29 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.9629 
+17:18:31 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.7958 
+17:18:33 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.9250 
+17:18:38 | [train_deeplab_v3_plus.py] | INFO: Epoch 005/050 
+Train loss: 0.7672, pixel acc: 0.7840, mIoU: 0.2289 
+Val loss: 0.9065, pixel acc: 0.7419, mIoU: 0.2319 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:18:39 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2319)
+17:18:42 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5928 
+17:18:45 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5526 
+17:18:48 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.8917 
+17:18:50 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.7751 
+17:18:52 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5076 
+17:18:54 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6849 
+17:19:00 | [train_deeplab_v3_plus.py] | INFO: Epoch 006/050 
+Train loss: 0.7215, pixel acc: 0.7938, mIoU: 0.2318 
+Val loss: 0.8518, pixel acc: 0.7506, mIoU: 0.2361 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:19:01 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2361)
+17:19:04 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6462 
+17:19:06 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.7608 
+17:19:09 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.7890 
+17:19:11 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.6873 
+17:19:14 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5938 
+17:19:16 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6090 
+17:19:21 | [train_deeplab_v3_plus.py] | INFO: Epoch 007/050 
+Train loss: 0.7129, pixel acc: 0.7918, mIoU: 0.2288 
+Val loss: 0.7926, pixel acc: 0.7612, mIoU: 0.2442 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:19:22 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2442)
+17:19:25 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6136 
+17:19:27 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.6397 
+17:19:30 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5070 
+17:19:32 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5816 
+17:19:35 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5952 
+17:19:37 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.8085 
+17:19:42 | [train_deeplab_v3_plus.py] | INFO: Epoch 008/050 
+Train loss: 0.6358, pixel acc: 0.8113, mIoU: 0.2587 
+Val loss: 0.8033, pixel acc: 0.7568, mIoU: 0.2585 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:19:43 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2585)
+17:19:46 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6643 
+17:19:49 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5727 
+17:19:51 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.6547 
+17:19:54 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.7406 
+17:19:56 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5723 
+17:19:58 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5645 
+17:20:04 | [train_deeplab_v3_plus.py] | INFO: Epoch 009/050 
+Train loss: 0.6038, pixel acc: 0.8224, mIoU: 0.2837 
+Val loss: 0.7730, pixel acc: 0.7693, mIoU: 0.2652 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:20:05 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2652)
+17:20:08 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6477 
+17:20:11 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5920 
+17:20:13 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.7355 
+17:20:15 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5498 
+17:20:18 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.6239 
+17:20:20 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4957 
+17:20:25 | [train_deeplab_v3_plus.py] | INFO: Epoch 010/050 
+Train loss: 0.6069, pixel acc: 0.8208, mIoU: 0.2860 
+Val loss: 0.7591, pixel acc: 0.7716, mIoU: 0.2814 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:20:26 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2814)
+17:20:29 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6795 
+17:20:31 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.8489 
+17:20:34 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5257 
+17:20:37 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.6812 
+17:20:39 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5227 
+17:20:41 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5375 
+17:20:47 | [train_deeplab_v3_plus.py] | INFO: Epoch 011/050 
+Train loss: 0.5810, pixel acc: 0.8306, mIoU: 0.2865 
+Val loss: 0.7806, pixel acc: 0.7592, mIoU: 0.2828 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:20:48 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2828)
+17:20:51 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4369 
+17:20:53 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5315 
+17:20:56 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.6819 
+17:20:58 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.7381 
+17:21:01 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.6291 
+17:21:03 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6474 
+17:21:08 | [train_deeplab_v3_plus.py] | INFO: Epoch 012/050 
+Train loss: 0.6359, pixel acc: 0.8153, mIoU: 0.2932 
+Val loss: 0.7440, pixel acc: 0.7709, mIoU: 0.2986 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:21:09 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.2986)
+17:21:12 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5014 
+17:21:15 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.7208 
+17:21:17 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5659 
+17:21:20 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4812 
+17:21:22 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.6974 
+17:21:24 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5421 
+17:21:30 | [train_deeplab_v3_plus.py] | INFO: Epoch 013/050 
+Train loss: 0.5724, pixel acc: 0.8283, mIoU: 0.2961 
+Val loss: 0.7689, pixel acc: 0.7752, mIoU: 0.2910 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:21:33 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.7064 
+17:21:35 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4599 
+17:21:38 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.6556 
+17:21:41 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4833 
+17:21:43 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3841 
+17:21:45 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6515 
+17:21:50 | [train_deeplab_v3_plus.py] | INFO: Epoch 014/050 
+Train loss: 0.5887, pixel acc: 0.8294, mIoU: 0.3158 
+Val loss: 0.7300, pixel acc: 0.7816, mIoU: 0.3009 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:21:51 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3009)
+17:21:54 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5381 
+17:21:56 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.6370 
+17:21:59 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.7236 
+17:22:01 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.7622 
+17:22:04 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5299 
+17:22:06 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5846 
+17:22:11 | [train_deeplab_v3_plus.py] | INFO: Epoch 015/050 
+Train loss: 0.5562, pixel acc: 0.8361, mIoU: 0.3293 
+Val loss: 0.6943, pixel acc: 0.7878, mIoU: 0.3124 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:22:12 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3124)
+17:22:15 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4854 
+17:22:17 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.7328 
+17:22:20 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3770 
+17:22:22 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.8745 
+17:22:25 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4329 
+17:22:26 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4173 
+17:22:32 | [train_deeplab_v3_plus.py] | INFO: Epoch 016/050 
+Train loss: 0.5557, pixel acc: 0.8340, mIoU: 0.3260 
+Val loss: 0.6806, pixel acc: 0.7940, mIoU: 0.3181 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:22:33 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3181)
+17:22:35 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.6039 
+17:22:38 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5815 
+17:22:40 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4763 
+17:22:43 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4926 
+17:22:45 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.5721 
+17:22:47 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4815 
+17:22:53 | [train_deeplab_v3_plus.py] | INFO: Epoch 017/050 
+Train loss: 0.5356, pixel acc: 0.8399, mIoU: 0.3364 
+Val loss: 0.6868, pixel acc: 0.7943, mIoU: 0.3292 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:22:54 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3292)
+17:22:57 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5324 
+17:22:59 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.7966 
+17:23:02 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5845 
+17:23:04 | [train_utils.py] | INFO: Batch 13/24 | Loss: 1.0743 
+17:23:06 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3757 
+17:23:09 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3502 
+17:23:14 | [train_deeplab_v3_plus.py] | INFO: Epoch 018/050 
+Train loss: 0.5288, pixel acc: 0.8412, mIoU: 0.3329 
+Val loss: 0.7026, pixel acc: 0.7878, mIoU: 0.3062 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:23:17 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5039 
+17:23:20 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3899 
+17:23:22 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.6576 
+17:23:25 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4577 
+17:23:28 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4267 
+17:23:29 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6766 
+17:23:35 | [train_deeplab_v3_plus.py] | INFO: Epoch 019/050 
+Train loss: 0.5097, pixel acc: 0.8503, mIoU: 0.3369 
+Val loss: 0.6780, pixel acc: 0.7921, mIoU: 0.3303 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:23:36 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3303)
+17:23:39 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3154 
+17:23:41 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3935 
+17:23:44 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4733 
+17:23:47 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5727 
+17:23:50 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3144 
+17:23:52 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5187 
+17:23:57 | [train_deeplab_v3_plus.py] | INFO: Epoch 020/050 
+Train loss: 0.4809, pixel acc: 0.8559, mIoU: 0.3688 
+Val loss: 0.6638, pixel acc: 0.7967, mIoU: 0.3302 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:24:01 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4393 
+17:24:04 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4064 
+17:24:06 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5647 
+17:24:09 | [train_utils.py] | INFO: Batch 13/24 | Loss: 1.0186 
+17:24:12 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4211 
+17:24:14 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5081 
+17:24:20 | [train_deeplab_v3_plus.py] | INFO: Epoch 021/050 
+Train loss: 0.5065, pixel acc: 0.8504, mIoU: 0.3507 
+Val loss: 0.6805, pixel acc: 0.8030, mIoU: 0.3398 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:24:21 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3398)
+17:24:24 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5848 
+17:24:26 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4605 
+17:24:29 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4914 
+17:24:32 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4541 
+17:24:35 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4311 
+17:24:37 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3546 
+17:24:42 | [train_deeplab_v3_plus.py] | INFO: Epoch 022/050 
+Train loss: 0.4989, pixel acc: 0.8511, mIoU: 0.3302 
+Val loss: 0.6384, pixel acc: 0.8003, mIoU: 0.3441 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:24:44 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3441)
+17:24:46 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4951 
+17:24:49 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3665 
+17:24:52 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4087 
+17:24:55 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5156 
+17:24:57 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3917 
+17:25:00 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6090 
+17:25:05 | [train_deeplab_v3_plus.py] | INFO: Epoch 023/050 
+Train loss: 0.4569, pixel acc: 0.8606, mIoU: 0.3476 
+Val loss: 0.6444, pixel acc: 0.8020, mIoU: 0.3512 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:25:07 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3512)
+17:25:10 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4613 
+17:25:13 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3699 
+17:25:15 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4839 
+17:25:18 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3398 
+17:25:21 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4996 
+17:25:22 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5110 
+17:25:28 | [train_deeplab_v3_plus.py] | INFO: Epoch 024/050 
+Train loss: 0.4708, pixel acc: 0.8561, mIoU: 0.3707 
+Val loss: 0.6432, pixel acc: 0.8033, mIoU: 0.3522 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:25:29 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3522)
+17:25:32 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3665 
+17:25:35 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5065 
+17:25:38 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4547 
+17:25:40 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4620 
+17:25:43 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3287 
+17:25:45 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4346 
+17:25:50 | [train_deeplab_v3_plus.py] | INFO: Epoch 025/050 
+Train loss: 0.4915, pixel acc: 0.8548, mIoU: 0.3663 
+Val loss: 0.6629, pixel acc: 0.8010, mIoU: 0.3494 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:25:54 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4029 
+17:25:56 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5299 
+17:25:59 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5767 
+17:26:01 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3836 
+17:26:04 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4777 
+17:26:06 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5865 
+17:26:12 | [train_deeplab_v3_plus.py] | INFO: Epoch 026/050 
+Train loss: 0.5039, pixel acc: 0.8528, mIoU: 0.3541 
+Val loss: 0.6939, pixel acc: 0.7849, mIoU: 0.3313 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:26:15 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4133 
+17:26:18 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4606 
+17:26:20 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3837 
+17:26:23 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5109 
+17:26:26 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3144 
+17:26:28 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4699 
+17:26:33 | [train_deeplab_v3_plus.py] | INFO: Epoch 027/050 
+Train loss: 0.4572, pixel acc: 0.8632, mIoU: 0.3916 
+Val loss: 0.6418, pixel acc: 0.8020, mIoU: 0.3477 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:26:37 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3296 
+17:26:40 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5075 
+17:26:42 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3589 
+17:26:45 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.2890 
+17:26:47 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4090 
+17:26:50 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3401 
+17:26:55 | [train_deeplab_v3_plus.py] | INFO: Epoch 028/050 
+Train loss: 0.4698, pixel acc: 0.8627, mIoU: 0.3724 
+Val loss: 0.6432, pixel acc: 0.8003, mIoU: 0.3639 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:26:56 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3639)
+17:26:59 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5143 
+17:27:02 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4475 
+17:27:05 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4697 
+17:27:07 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4972 
+17:27:10 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3218 
+17:27:12 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5543 
+17:27:17 | [train_deeplab_v3_plus.py] | INFO: Epoch 029/050 
+Train loss: 0.4613, pixel acc: 0.8656, mIoU: 0.4025 
+Val loss: 0.6315, pixel acc: 0.8079, mIoU: 0.3576 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:27:21 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4788 
+17:27:23 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4065 
+17:27:26 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4434 
+17:27:29 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3838 
+17:27:31 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4728 
+17:27:33 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4349 
+17:27:39 | [train_deeplab_v3_plus.py] | INFO: Epoch 030/050 
+Train loss: 0.4492, pixel acc: 0.8612, mIoU: 0.3734 
+Val loss: 0.6508, pixel acc: 0.7948, mIoU: 0.3634 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:27:42 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3219 
+17:27:45 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.2827 
+17:27:48 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3703 
+17:27:50 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3105 
+17:27:53 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4815 
+17:27:55 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5310 
+17:28:00 | [train_deeplab_v3_plus.py] | INFO: Epoch 031/050 
+Train loss: 0.4128, pixel acc: 0.8735, mIoU: 0.4062 
+Val loss: 0.6170, pixel acc: 0.8074, mIoU: 0.3557 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:28:04 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.5387 
+17:28:07 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4231 
+17:28:09 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4463 
+17:28:12 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5097 
+17:28:15 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4569 
+17:28:17 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3139 
+17:28:22 | [train_deeplab_v3_plus.py] | INFO: Epoch 032/050 
+Train loss: 0.4667, pixel acc: 0.8584, mIoU: 0.3754 
+Val loss: 0.6081, pixel acc: 0.8107, mIoU: 0.3750 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:28:24 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3750)
+17:28:27 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3606 
+17:28:29 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.2893 
+17:28:32 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.6033 
+17:28:34 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4628 
+17:28:37 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4371 
+17:28:39 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.5160 
+17:28:45 | [train_deeplab_v3_plus.py] | INFO: Epoch 033/050 
+Train loss: 0.4354, pixel acc: 0.8719, mIoU: 0.3784 
+Val loss: 0.6066, pixel acc: 0.8095, mIoU: 0.3647 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:28:48 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4303 
+17:28:51 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3401 
+17:28:54 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5761 
+17:28:56 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4585 
+17:28:59 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3933 
+17:29:01 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4538 
+17:29:06 | [train_deeplab_v3_plus.py] | INFO: Epoch 034/050 
+Train loss: 0.4190, pixel acc: 0.8714, mIoU: 0.3867 
+Val loss: 0.6084, pixel acc: 0.8102, mIoU: 0.3744 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:29:10 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4887 
+17:29:12 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4427 
+17:29:15 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.6384 
+17:29:18 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5140 
+17:29:20 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3758 
+17:29:22 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4347 
+17:29:28 | [train_deeplab_v3_plus.py] | INFO: Epoch 035/050 
+Train loss: 0.4553, pixel acc: 0.8620, mIoU: 0.3795 
+Val loss: 0.5950, pixel acc: 0.8124, mIoU: 0.3727 
+Encoder LR: 1.00e-04, Decoder LR: 1.00e-03
+17:29:31 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3635 
+17:29:34 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4711 
+17:29:36 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3771 
+17:29:39 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4060 
+17:29:41 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4063 
+17:29:44 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3317 
+17:29:49 | [train_deeplab_v3_plus.py] | INFO: Epoch 036/050 
+Train loss: 0.4174, pixel acc: 0.8727, mIoU: 0.3944 
+Val loss: 0.6058, pixel acc: 0.8117, mIoU: 0.3698 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:29:52 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3015 
+17:29:55 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3843 
+17:29:58 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3751 
+17:30:00 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4815 
+17:30:03 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4011 
+17:30:05 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3206 
+17:30:10 | [train_deeplab_v3_plus.py] | INFO: Epoch 037/050 
+Train loss: 0.3749, pixel acc: 0.8845, mIoU: 0.4443 
+Val loss: 0.5891, pixel acc: 0.8136, mIoU: 0.3809 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:30:12 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3809)
+17:30:15 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4107 
+17:30:17 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3320 
+17:30:20 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3375 
+17:30:23 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4205 
+17:30:25 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4075 
+17:30:27 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3935 
+17:30:33 | [train_deeplab_v3_plus.py] | INFO: Epoch 038/050 
+Train loss: 0.3918, pixel acc: 0.8794, mIoU: 0.4321 
+Val loss: 0.5807, pixel acc: 0.8159, mIoU: 0.3795 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:30:36 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.2827 
+17:30:39 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3213 
+17:30:42 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3221 
+17:30:44 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4025 
+17:30:47 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3898 
+17:30:49 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.2912 
+17:30:54 | [train_deeplab_v3_plus.py] | INFO: Epoch 039/050 
+Train loss: 0.3727, pixel acc: 0.8847, mIoU: 0.4267 
+Val loss: 0.5710, pixel acc: 0.8183, mIoU: 0.3910 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:30:56 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3910)
+17:30:58 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.2403 
+17:31:01 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3645 
+17:31:04 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.4228 
+17:31:06 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.5027 
+17:31:08 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3934 
+17:31:11 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4648 
+17:31:16 | [train_deeplab_v3_plus.py] | INFO: Epoch 040/050 
+Train loss: 0.3603, pixel acc: 0.8897, mIoU: 0.4236 
+Val loss: 0.5658, pixel acc: 0.8193, mIoU: 0.3928 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:31:17 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.3928)
+17:31:20 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4586 
+17:31:23 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4268 
+17:31:25 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3504 
+17:31:28 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3981 
+17:31:30 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3969 
+17:31:32 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3358 
+17:31:38 | [train_deeplab_v3_plus.py] | INFO: Epoch 041/050 
+Train loss: 0.4021, pixel acc: 0.8783, mIoU: 0.4295 
+Val loss: 0.5884, pixel acc: 0.8139, mIoU: 0.3823 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:31:41 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4197 
+17:31:44 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3789 
+17:31:46 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3113 
+17:31:49 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3436 
+17:31:52 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4120 
+17:31:54 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.6024 
+17:31:59 | [train_deeplab_v3_plus.py] | INFO: Epoch 042/050 
+Train loss: 0.4120, pixel acc: 0.8800, mIoU: 0.4284 
+Val loss: 0.5796, pixel acc: 0.8182, mIoU: 0.4022 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:32:00 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.4022)
+17:32:03 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.2597 
+17:32:05 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3417 
+17:32:08 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3451 
+17:32:10 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3788 
+17:32:13 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4091 
+17:32:15 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4044 
+17:32:21 | [train_deeplab_v3_plus.py] | INFO: Epoch 043/050 
+Train loss: 0.3904, pixel acc: 0.8805, mIoU: 0.4197 
+Val loss: 0.5665, pixel acc: 0.8195, mIoU: 0.3968 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:32:24 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3712 
+17:32:26 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.2916 
+17:32:29 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3406 
+17:32:32 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.2681 
+17:32:34 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.2610 
+17:32:36 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3799 
+17:32:42 | [train_deeplab_v3_plus.py] | INFO: Epoch 044/050 
+Train loss: 0.3783, pixel acc: 0.8844, mIoU: 0.4174 
+Val loss: 0.5726, pixel acc: 0.8163, mIoU: 0.4005 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:32:45 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3489 
+17:32:48 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.4400 
+17:32:51 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.2629 
+17:32:53 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3415 
+17:32:56 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3932 
+17:32:58 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3589 
+17:33:03 | [train_deeplab_v3_plus.py] | INFO: Epoch 045/050 
+Train loss: 0.3949, pixel acc: 0.8765, mIoU: 0.4183 
+Val loss: 0.5863, pixel acc: 0.8167, mIoU: 0.3953 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:33:07 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4011 
+17:33:09 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3430 
+17:33:12 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.5174 
+17:33:15 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3790 
+17:33:17 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3902 
+17:33:19 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4382 
+17:33:25 | [train_deeplab_v3_plus.py] | INFO: Epoch 046/050 
+Train loss: 0.4001, pixel acc: 0.8776, mIoU: 0.4086 
+Val loss: 0.5557, pixel acc: 0.8229, mIoU: 0.4057 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:33:26 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.4057)
+17:33:29 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.4827 
+17:33:31 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.5905 
+17:33:34 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.2328 
+17:33:37 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.4026 
+17:33:39 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.2292 
+17:33:41 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3848 
+17:33:47 | [train_deeplab_v3_plus.py] | INFO: Epoch 047/050 
+Train loss: 0.3875, pixel acc: 0.8817, mIoU: 0.4427 
+Val loss: 0.5710, pixel acc: 0.8202, mIoU: 0.3931 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:33:50 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3907 
+17:33:53 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.2956 
+17:33:55 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3942 
+17:33:58 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3624 
+17:34:00 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4010 
+17:34:02 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.3362 
+17:34:08 | [train_deeplab_v3_plus.py] | INFO: Epoch 048/050 
+Train loss: 0.3473, pixel acc: 0.8922, mIoU: 0.4584 
+Val loss: 0.5632, pixel acc: 0.8209, mIoU: 0.4058 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:34:09 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.4058)
+17:34:12 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3733 
+17:34:15 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.2959 
+17:34:17 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.2659 
+17:34:20 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3377 
+17:34:23 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.4709 
+17:34:25 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4428 
+17:34:30 | [train_deeplab_v3_plus.py] | INFO: Epoch 049/050 
+Train loss: 0.3759, pixel acc: 0.8832, mIoU: 0.4470 
+Val loss: 0.5510, pixel acc: 0.8245, mIoU: 0.4091 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:34:31 | [train_deeplab_v3_plus.py] | INFO: New best model saved: checkpoints/deeplab_v3_plus/best_model.pth (val mIoU: 0.4091)
+17:34:34 | [train_utils.py] | INFO: Batch 1/24 | Loss: 0.3297 
+17:34:37 | [train_utils.py] | INFO: Batch 5/24 | Loss: 0.3469 
+17:34:39 | [train_utils.py] | INFO: Batch 9/24 | Loss: 0.3735 
+17:34:42 | [train_utils.py] | INFO: Batch 13/24 | Loss: 0.3146 
+17:34:45 | [train_utils.py] | INFO: Batch 17/24 | Loss: 0.3902 
+17:34:47 | [train_utils.py] | INFO: Batch 21/24 | Loss: 0.4151 
+17:34:52 | [train_deeplab_v3_plus.py] | INFO: Epoch 050/050 
+Train loss: 0.3554, pixel acc: 0.8881, mIoU: 0.4365 
+Val loss: 0.5607, pixel acc: 0.8217, mIoU: 0.3946 
+Encoder LR: 5.00e-05, Decoder LR: 5.00e-04
+17:34:53 | [train_deeplab_v3_plus.py] | INFO: Training finished.
+17:34:53 | [train_deeplab_v3_plus.py] | INFO: Best validation mIoU: 0.4091
+17:34:53 | [train_deeplab_v3_plus.py] | INFO: Best epoch: 49
+17:34:53 | [train_deeplab_v3_plus.py] | INFO: Best checkpoint: checkpoints/deeplab_v3_plus/best_model.pth
+17:34:53 | [train_deeplab_v3_plus.py] | INFO: Last checkpoint: checkpoints/deeplab_v3_plus/last_model.pth
