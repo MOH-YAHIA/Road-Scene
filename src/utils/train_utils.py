@@ -101,4 +101,5 @@ def run_epoch(
         "loss": average_loss,
         "pixel_accuracy": pixel_accuracy,
         "miou": miou,
+        "confusion_matrix": confusion_matrix,
     }
