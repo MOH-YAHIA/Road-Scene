@@ -1,0 +1,26 @@
+# configs/evaluation_config.yml
+
+dataset:
+  root_dir: dataset/CamVid
+  image_size: [224, 224]
+  ignore_index: -1
+
+# Model
+model:
+  num_classes: 32 
+  n_freeze_layers: 5 # [stem, layer1, layer2, layer3, layer4]
+
+evaluation:
+  batch_size: 8
+  num_workers: 4
+  ignore_index: -1
+
+checkpoints:
+  Naive: checkpoints/naive/best_model.pth
+  U-Net: checkpoints/u_net/best_model.pth
+  DeepLabV3+: checkpoints/deeplab_v3_plus/best_model.pth
+
+output:
+  results_dir: "evaluation_results"
+  log_dir: "logs/evaluation"
+  log_name: "evaluation.log"
